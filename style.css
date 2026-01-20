@@ -24,7 +24,11 @@ p{
 .green{
     color: #00FF88;
 }
-
+.grad{
+    -webkit-background-clip: text;
+     background-image: linear-gradient(47.64deg, rgba(247, 233, 63, 1),rgba(251, 9, 180, 1),rgba(145, 0, 248, 1));
+     color: transparent;
+}
 
 .nav{
     flex-wrap: wrap;
@@ -54,9 +58,9 @@ p{
     
 }
 .banner-img{
-     
+     width:400px;
      height:300px;
-     padding: 69px 0 0 50px;
+     padding:69px 60px 0 0 ;
      text-align: center;
      background-image: url(assets/hero-circle.png) ;
      background-repeat: no-repeat;
@@ -160,9 +164,7 @@ p{
     grid-row:span 2;
     border-radius: 40px;
 }
-.box-card1 img{
-    /* padding-top: 100px; */
-}
+
 .box-card2{
     grid-column: span 2;
     border-radius: 40px;
@@ -256,9 +258,7 @@ p{
         flex-direction: column;
 
     }
-    .about{
-        
-    }
+    
     .about-card{
         width: 100%;
         display: grid;
