@@ -5,18 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
 </head>
-<body class="body">
+<body class="inter-font">
     <header class="header-content">
         <nav class="nav display-flex">
-            <h1 class="tech">TechWave</h1>
+            <h1 class="tech">Tech<span class="grad">Wave</span></h1>
             <ul class="nav-ul display-flex">
                 <li class="nav-list"><a href="" class="nav-link">About</a></li>
                 <li class="nav-list"><a href="" class="nav-link">Episodes</a></li>
                 <li class="nav-list"><a href="" class="nav-link">Host</a></li>
             </ul>
             <div >
-                <button class="btn grd">Subscribe</button>
+                <button class="btn grd">Subscribe<i class="fa-solid fa-right-long"></i>
+</button>
             </div>
         </nav>
         <div class="banner">
@@ -30,8 +35,8 @@
                     <p>Your daily dose of tech insights, productivity hacks, and personal growth </p>
                 </div>
             <div >
-                <button class="btn grd">Listen on Spotify</button>
-                <button class="btn trns">Subscribe</button>
+                <button class="btn grd"><img src="assets/spotify.png" alt=""> Listen on Spotify</button>
+                <button class="btn trns"><img src="assets/message.png" alt=""> Subscribe</button>
             </div>
             </div>
         </div>
@@ -101,21 +106,21 @@
     </section>
 
     <section class="feature-content">
-        <h1>Featured Episodes</h1>
+        <div class="h1"><h1>Featured Episodes</h1></div>
         <div class="feature-div">
             <div class="feature">
                 <iframe width="380" height="214" src="https://www.youtube.com/embed/SJKr7BPOXY0?si=mGEc_Kl5bSgv5S5M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
            <div class="fea-text">
              <h3>The Future of AI in Everyday Life</h3>
             <p>Exploring how artificial intelligence is transforming our daily routines and what to expect in the next decade.</p>  
-            <p><img src="assets/clock.png" alt=""> 42 min</p> 
+            <p><img src="assets/clock.png" alt=""><span class="green">42 min</span> </p> 
            </div>
         </div>
         <div class="feature">
             <iframe width="380" height="214" src="https://www.youtube.com/embed/jNI0fiX4q4A?si=GQynfvWfL3V-81SZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <div class="fea-text"><h3>The Future of AI in Everyday Life</h3>
             <p>Exploring how artificial intelligence is transforming our daily routines and what to expect in the next decade.</p>
-            <p><img src="assets/clock.png" alt=""> 42 min</p> 
+            <p><img src="assets/clock.png" alt=""> <span class="green">34 min</span> </p> 
         </div>
             
         </div>
@@ -123,7 +128,7 @@
             <iframe width="380" height="214" src="https://www.youtube.com/embed/aNYEtGxjGVc?si=-a5q11ua5oxiWBGe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <div class="fea-text"><h3>The Future of AI in Everyday Life</h3>
             <p>Exploring how artificial intelligence is transforming our daily routines and what to expect in the next decade.</p>
-            <p><img src="assets/clock.png" alt=""> 42 min</p> 
+            <p><img src="assets/clock.png" alt=""> <span class="green">54 min</span> </p> 
         </div>
         </div>
         </div>
@@ -133,7 +138,7 @@
                 <div class="host">
                     <img src="assets/host.png" alt="">
                 </div>
-                <div class="host">
+                <div class="host1">
                     <h3>Alex Kumar</h3>
                     <p>Tech entrepreneur, productivity expert, and lifelong learner. Alex has been in the tech industry for over 10 years, working with startups and Fortune 500 companies. Through TechWave, Alex shares insights from industry leaders and practical advice for anyone looking to grow in tech.</p>
                     <div class="img">
@@ -158,5 +163,28 @@
         </div>
     
     </section>
+
+    <footer class="foot">
+        <h1>Tech<span class="grad">Wave</span> </h1>
+        <div class="foot-icon">
+            <div class="icon">
+                <img src="assets/spotify.png" alt="">
+                <p>Spotify</p>
+            </div>
+            <div class="icon">
+                <img src="assets/apple-podcast.png" alt="">
+                <p>Apple Podcasts</p>
+            </div>
+            <div class="icon">
+                <img src="assets/youtube-podcast.png" alt="">
+                <p>YouTube</p>
+            </div>
+            <div class="icon">
+                <img src="assets/twitter.png" alt="">
+                <p>Twitter</p>
+            </div>
+        </div>
+        <p>&copy;2026 TechWave Podcast. All rights reserved.</p>
+    </footer>
 </body>
 </html>
